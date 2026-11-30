@@ -1,4 +1,4 @@
-Faction,Class,Name,Image Folder,Image,Description
+Faction,Class,Name,Image Folder,Image,Description,Game Ver
 Hiss,Special,Vending Machine,/control-resonant-reference/images/enemies/hiss/,vending_machine_large.tex.png,"<p>THREAT ASSESSMENT: VENDING MACHINE</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>This is a curious one. The Vending Machine is not so much a Hiss variant or even an ""enemy"" - as it is a corrupted piece of the decor of the Oldest House, now loose in the city.</p></div>
@@ -8,7 +8,7 @@ Hiss,Special,Vending Machine,/control-resonant-reference/images/enemies/hiss/,ve
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Does this indicate some form of playfulness from the Hiss? I dare not even think what that might mean for us in the big picture - have we underestimated the Hiss and its functionality for years? Best to think of this specimen as an outlier.</p></div>
 </div>
     <p>Rick Patel<br />
-    Senior Analyst, Threat Assessment Team</p>"
+    Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hiss,Drone,Hiss Guard,/control-resonant-reference/images/enemies/hiss/drone/,artillery_large.tex.png,"<p>THREAT ASSESSMENT: HISS GUARD</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>This ""Drone"" enemy type has been observed attacking from a distance by using projectiles drawn from its surroundings, seemingly telekinetically.</p></div>
@@ -18,7 +18,7 @@ Hiss,Drone,Hiss Guard,/control-resonant-reference/images/enemies/hiss/drone/,art
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Relatively easy to defeat, especially in smaller numbers. Although, this statement is of course easy to make from the side-lines.</p></div>
 </div>
     <p>Rick Patel<br />
-    Senior Analyst, Threat Assessment Team</p>"
+    Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hiss,Drone,Hiss Charged,/control-resonant-reference/images/enemies/hiss/drone/,charged_large.tex.png,"<p>THREAT ASSESSMENT: HISS CHARGED</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Yet another known variant from the Hiss invasion that overtook the Oldest House.</p></div>
@@ -28,7 +28,7 @@ Hiss,Drone,Hiss Charged,/control-resonant-reference/images/enemies/hiss/drone/,c
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>The damage the explosions cause is significant and affects the immediate surroundings, and sadly, we've seen it leave people with severe burns, in the cases where they live.</p></div>
 </div>
     <p>Rick Patel<br />
-    Senior Analyst, Threat Assessment Team</p>"
+    Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hiss,Drone,Hiss Elevated,/control-resonant-reference/images/enemies/hiss/drone/,elevated_large.tex.png,"<p>THREAT ASSESSMENT: HISS ELEVATED</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>This Hiss variant is familiar to us from the Oldest House invasion and seems to have remained in its original state even beyond the Lockdown.</p></div>
@@ -37,7 +37,7 @@ Hiss,Drone,Hiss Elevated,/control-resonant-reference/images/enemies/hiss/drone/,
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>I've observed an interesting attack from the Hiss Elevated where it charges the target at considerable speed and hits them with a small impulse wave. Although this sudden attack momentarily drains the enemy, leaving it vulnerable on the ground, it still exhibits this behavior. A lack of strategical thinking or an ""all or nothing"" mentality? Can the Hiss exhibit either?</p></div>
 </div>
     <p>Rick Patel<br />
-    Senior Analyst, Threat Assessment Team</p>"
+    Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hiss,Drone,Hiss Provoker,/control-resonant-reference/images/enemies/hiss/drone/,hermit_large.tex.png,"<p>THREAT ASSESSMENT: HISS PROVOKER</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>The Hiss Provoker is another ""Drone"" enemy that uses projectiles. but what makes this specimen especially interesting is its stationary nature</p></div>
@@ -46,7 +46,7 @@ Hiss,Drone,Hiss Provoker,/control-resonant-reference/images/enemies/hiss/drone/,
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>The casing itself seems to be the fleshy remains of the person this Hiss enemy used to be, and the operating part of it now only the skeleton. Disturbing.</p></div>
 </div>
     <p>Rick Patel<br />
-    Senior Analyst, Threat Assessment Team</p>"
+    Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hiss,Drone,Hiss Passenger,/control-resonant-reference/images/enemies/hiss/drone/,mini_blob_large.tex.png,"<p>THREAT ASSESSMENT: HISS PASSENGER</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>The Hiss Passenger, a fast and fairly small melee ""Drone"" enemy, seems to originate from the Hiss Transporter variant. This seems very logical, given their connection.</p></div>
@@ -56,7 +56,7 @@ Hiss,Drone,Hiss Passenger,/control-resonant-reference/images/enemies/hiss/drone/
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Rangers who have encountered this enemy have stated that they were unable to stun the Hiss Passenger with their attacks, even when it was close to death.</p></div>
 </div>
     <p>Rick Patel<br />
-    Senior Analyst, Threat Assessment Team</p>"
+    Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hiss,Drone,Hiss Thug,/control-resonant-reference/images/enemies/hiss/drone/,soldier_large.tex.png,"<p>THREAT ASSESSMENT: HISS THUG</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>The Hiss Thug is a melee ""Drone"" enemy that exhibits slow movement as it advances on its target, then an equally slow melee attack when in range.</p></div>
@@ -64,7 +64,7 @@ Hiss,Drone,Hiss Thug,/control-resonant-reference/images/enemies/hiss/drone/,sold
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>This Hiss variant uses its elongated, misshapen arms as weapons. One might wonder is this intentional, opportunistic action or just a physical flailing, a symptom of the mutation?</p></div>
 </div>
     <p>Rick Patel<br />
-    Senior Analyst, Threat Assessment Team</p>"
+    Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hiss,Heavy,Hiss Transporter,/control-resonant-reference/images/enemies/hiss/heavy/,blob_large.tex.png,"<p>THREAT ASSESSMENT: HISS TRANSPORTER</p>
 
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
@@ -75,7 +75,7 @@ Hiss,Heavy,Hiss Transporter,/control-resonant-reference/images/enemies/hiss/heav
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>The above seems to indicate that the people inside the vehicle at the time of corruption are now all one, a part of the whole. While there is some strange beauty in this unity, it's clearly also able to destroy the one, the self. A common theme with the Hiss, I suppose.</p></div>
 </div>
     <p>Rick Patel<br />
-    Senior Analyst, Threat Assessment Team</p> "
+    Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Hiss,Heavy,Hiss Freighter,/control-resonant-reference/images/enemies/hiss/heavy/,brute_arcs_large.tex.png,"<p>THREAT ASSESSMENT: HISS FREIGHTER</p>
     
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
@@ -85,7 +85,7 @@ Hiss,Heavy,Hiss Freighter,/control-resonant-reference/images/enemies/hiss/heavy/
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Frankly, I'm getting burned out on seeing all this violence and all these monstrosities. How many of these freaks of ""nature"" can there be?</p></div>
 </div>
 <p>Rick Patel<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Hiss,Heavy,Hiss Collider,/control-resonant-reference/images/enemies/hiss/heavy/,brute_large.tex.png,"<p>THREAT ASSESSMENT: HISS COLLIDER</p>
     
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
@@ -95,7 +95,7 @@ Hiss,Heavy,Hiss Collider,/control-resonant-reference/images/enemies/hiss/heavy/,
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Gladly, I've witnessed some of our people being able to dodge or jump over the enemy when it is performing the above attack - much like a matador fighting a bull (a problematic ""sport"" but an apt comparison).</p></div>
 </div>
 <p>Rick Patel<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Hiss,Heavy,Hiss Cluster,/control-resonant-reference/images/enemies/hiss/heavy/,cluster_large.tex.png,"<p>THREAT ASSESSMENT: HISS CLUSTER</p>
     
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
@@ -105,7 +105,7 @@ Hiss,Heavy,Hiss Cluster,/control-resonant-reference/images/enemies/hiss/heavy/,c
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Does the Hiss assign these different roles to individual Hiss variants according to some incomprehensible system or are they just born out of necessity there on the spot, like an improvised play? Your guess is as good as mine.</p></div>
 </div>
 <p>Rick Patel<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Hiss,Heavy,Hiss Distorted,/control-resonant-reference/images/enemies/hiss/heavy/,distorted_large.tex.png,"<p>THREAT ASSESSMENT: HISS DISTORTED</p>
     
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
@@ -115,7 +115,7 @@ Hiss,Heavy,Hiss Distorted,/control-resonant-reference/images/enemies/hiss/heavy/
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>I'd hate to be the mouse.</p></div>
 </div>
 <p>Rick Patel<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Hiss,Heavy,Hiss Riveter,/control-resonant-reference/images/enemies/hiss/heavy/,glider_large.tex.png,"<p>THREAT ASSESSMENT: HISS RIVETER</p>
     
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
@@ -125,7 +125,7 @@ Hiss,Heavy,Hiss Riveter,/control-resonant-reference/images/enemies/hiss/heavy/,g
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>The use of the tool as a weapon is interesting. Where other Hiss variants use themselves or their mutated body parts as weapons, this enemy carries a remnant of its former job and now uses it against others. There's some social commentary there - breaking free from the laborer's role, maybe?</p></div>
 </div>
 <p>Rick Patel<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Hiss,Heavy,Hiss Ruiner,/control-resonant-reference/images/enemies/hiss/heavy/,leviathan_large.tex.png,"<p>THREAT ASSESSMENT: HISS RUINER</p>
     
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
@@ -135,7 +135,7 @@ Hiss,Heavy,Hiss Ruiner,/control-resonant-reference/images/enemies/hiss/heavy/,le
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>According to the Rangers' reports, the destruction of these weak spots takes three rounds to complete. Is three the magic number for any other Hiss variants? Something to look out for.</p></div>
 </div>
 <p>Rick Patel<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Hiss,Heavy,Hiss Pursuer,/control-resonant-reference/images/enemies/hiss/heavy/,pursuer_large.tex.png,"<p>THREAT ASSESSMENT: HISS PURSUER</p>
     
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
@@ -146,7 +146,7 @@ Hiss,Heavy,Hiss Pursuer,/control-resonant-reference/images/enemies/hiss/heavy/,p
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Something about this variant's M.O. makes me think of a feral animal, hell-bent on the hunt. But perhaps I'm anthropomorphizing both animals and the Hiss with that imagery.</p></div>
 </div>
 <p>Rick Patel<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Hiss,Heavy,Hiss Focused,/control-resonant-reference/images/enemies/hiss/heavy/,sniper_large.tex.png,"<p>THREAT ASSESSMENT: HISS FOCUSED</p>
     
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
@@ -156,7 +156,7 @@ Hiss,Heavy,Hiss Focused,/control-resonant-reference/images/enemies/hiss/heavy/,s
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>The way the Hiss Focused operates - from a distance, with accuracy and relentlessness - makes me wonder why this method is not more favored among the Hiss. Maybe the evolution of the Hiss is a work in progress and the different variants are test cases, experiments? Or maybe it's all randomized, meaningless? I really don't know.</p></div>
 </div>
 <p>Rick Patel<br />
-Senior Analyst. Threat Assessment Team "
+Senior Analyst. Threat Assessment Team ",Base/1.4.2
 Hiss,Apex,Hiss Transporter - Apex,/control-resonant-reference/images/enemies/hiss/apex/,miniboss_blob_large.tex.png,"<p>THREAT ASSESSMENT: HISS TRANSPORTER - APEX</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>One might think the Hiss Transporter does not require an ""Apex"" variant of itself, but alas, I've observed one in the field. </p></div>
@@ -165,7 +165,7 @@ Hiss,Apex,Hiss Transporter - Apex,/control-resonant-reference/images/enemies/his
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Interestingly, there appears to be an additional weak spot, a destructible ""extremity"" on this variant. Is this the cost of the ""upgrade"" to its M.O.? Something to think about.</p></div>
 </div>
 <p>Rick Patel<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Hiss,Apex,Hiss Freighter - Apex,/control-resonant-reference/images/enemies/hiss/apex/,miniboss_brute_arcs_large.tex.png,"<p>THREAT ASSESSMENT: HISS FREIGHTER - APEX</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>We have identified a powerful sub-type of some of the enemies to which we've given the moniker ""Apex"".</p></div>
@@ -174,7 +174,7 @@ Hiss,Apex,Hiss Freighter - Apex,/control-resonant-reference/images/enemies/hiss/
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>This improved efficiency may suggest we're seeing the Hiss evolve in real time. An unnerving observation.</p></div>
 </div>
 <p>Rick Patel<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Hiss,Apex,Hiss Riveter - Apex,/control-resonant-reference/images/enemies/hiss/apex/,miniboss_glider_large.tex.png,"<p>THREAT ASSESSMENT: HISS RIVETER - APEX
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>The ""Apex"" variant of the Hiss Riveter seems to have upped its ante. Instead of throwing one jackhammer at its opponent, this enemy fires three of them at the same time. Efficient, yes. Challenging and deadly, also yes.</p></div>
@@ -182,7 +182,7 @@ Hiss,Apex,Hiss Riveter - Apex,/control-resonant-reference/images/enemies/hiss/ap
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Subjective note: As someone who is not a fan of loud noises, this enemy is certainly not pleasant to observe in action.</p></div>
 </div>
 <p>Rick Patel<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Hiss,Apex,Hiss Ruiner - Apex,/control-resonant-reference/images/enemies/hiss/apex/,miniboss_leviathan_large.tex.png,"<p>THREAT ASSESSMENT: HISS RUINER - APEX</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>The ""Apex"" variant of the Hiss Ruiner appears to have prolonged its ""Cruise"" attack. It now flies over its target and releases explosive projectiles three consecutive times instead of just the one. (Here it is again: ""three"" - this number seems to be tied to the Hiss Ruiner's behavior in the ""Apex"" form as well.) (Lydia, have you noticed this number come up in your assessments? Let's sync later!)</p></div>
@@ -190,7 +190,7 @@ Hiss,Apex,Hiss Ruiner - Apex,/control-resonant-reference/images/enemies/hiss/ape
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>The ""Apex"" enemy variants overall seem to be exceptionally dangerous foes to encounter. (Lydia, if they tell you I was at the Field Hospital, don't worry, it was just a couple burns. Could've been worse. Guess I should've taken your advice.)</p></div>
 </div>
 <p>Rick Patel<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Hiss,Apex,Hiss Distorted - Apex,/control-resonant-reference/images/enemies/hiss/apex/,miniboss_master_large.tex.png,"<p>THREAT ASSESSMENT: HISS DISTORTED - APEX</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>The ""Apex"" variant of the Hiss Distorted has some subtle, but distinct ""improvements"" to its M.O.</p></div>
@@ -198,7 +198,7 @@ Hiss,Apex,Hiss Distorted - Apex,/control-resonant-reference/images/enemies/hiss/
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>This evolution in its behavior might suggest it's striving for a more effective offense, while preserving itself. It's unnerving to think about how much more the Hiss could evolve, given enough time.</p></div>
 </div>
 <p>Rick Patel<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Hiss,Apex,Hiss Pursuer - Apex,/control-resonant-reference/images/enemies/hiss/apex/,miniboss_pursuer_large.tex.png,"<p>THREAT ASSESSMENT: HISS PURSUER - APEX</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>I got too close to this ""Apex"" Hiss variant while observing its attack patterns. The sickening twisting of its body and the sudden spinning, like a storm of sharp blades rushing at you... I was caught off guard.</p></div>
@@ -207,7 +207,7 @@ Hiss,Apex,Hiss Pursuer - Apex,/control-resonant-reference/images/enemies/hiss/ap
 <p>I could have died. Another close call like that and it might just be the end for me. I don't want to go without taking a chance on us, Lydia. Remember how we laughed at our ideal dates being the exact opposites of each other, how chaotic a pair we'd make? It doesn't have to be just a joke. I think we could have something real together, you and I. What do you think?</p>
 <p>(Don't worry, you can tell me over coffee what a coward I am for not doing this in person.)</p>
 <p>Rick Patel<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Hiss,Apex,Hiss Focused - Apex,/control-resonant-reference/images/enemies/hiss/apex/,miniboss_sniper_large.tex.png,"<p>THREAT ASSESSMENT: HISS FOCUSED - APEX</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>The ""Apex"" variant of the Hiss Focused is able to become invisible at will, a skill previously only observed in the Hiss Distorted. Or rather, near invisible a very faint silhouette remains for the eagle-eyed (or those willing to get as close as I did) to see.</p></div>
@@ -215,7 +215,7 @@ Hiss,Apex,Hiss Focused - Apex,/control-resonant-reference/images/enemies/hiss/ap
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>This enemy's energy beams appear to have evolved to be more destructive they now inflict the burning effect I've unfortunately witnessed with other types of Hiss as well. I suppose in a war like ours, you can't avoid getting burned.</p></div>
 </div>
 <p>Rick Patel<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Mold,Drone,Mold Host,/control-resonant-reference/images/enemies/mold/drone/,moldbag_large.tex.png,"<p>THREAT ASSESSMENT: MOLD HOST</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Classifying this as a ""Drone""-type Mold variant</p></div>
@@ -227,7 +227,7 @@ Mold,Drone,Mold Host,/control-resonant-reference/images/enemies/mold/drone/,mold
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Do not eat the Mold Host, obviously</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Mold,Drone,Mold Launcher,/control-resonant-reference/images/enemies/mold/drone/,moldbag_rocket_large.tex.png,"<p>THREAT ASSESSMENT: MOLD LAUNCHER</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>A ""Drone"" type Mold variant</p></div>
@@ -238,7 +238,7 @@ Mold,Drone,Mold Launcher,/control-resonant-reference/images/enemies/mold/drone/,
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>(Kind of like me in my first decade of relationships)</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Mold,Drone,Mold Spreader,/control-resonant-reference/images/enemies/mold/drone/,moldbag_shotgun_large.tex.png,"<p>THREAT ASSESSMENT: MOLD SPREADER</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>A resilient ""Drone"" type Mold variant</p></div>
@@ -251,7 +251,7 @@ Mold,Drone,Mold Spreader,/control-resonant-reference/images/enemies/mold/drone/,
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>(I shouldn't leave these notes in but the world is ending, this is my outlet)</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Mold,Drone,Mold Spitter,/control-resonant-reference/images/enemies/mold/drone/,spitter_large.tex.png,"<p>THREAT ASSESSMENT: MOLD SPITTER</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Another ""Drone"" type Mold variant</p></div>
@@ -263,7 +263,7 @@ Mold,Drone,Mold Spitter,/control-resonant-reference/images/enemies/mold/drone/,s
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>When killed (Destroyed? Is this stuff even properly alive?), leaves behind a toxic cloud</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Mold,Heavy,Mold Blight,/control-resonant-reference/images/enemies/mold/heavy/,juggernaut_geysers_large.tex.png,"<p>THREAT ASSESSMENT: MOLD BLIGHT</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>A ""Heavy"" type Mold variant</p></div>
@@ -277,7 +277,7 @@ Mold,Heavy,Mold Blight,/control-resonant-reference/images/enemies/mold/heavy/,ju
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>(This is all speculation; if somebody wants to try and get an evaluation out of Underhill, be my guest, I can't deal with that. Rick? You've got more patience than me)</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Mold,Heavy,Mold Scrapper,/control-resonant-reference/images/enemies/mold/heavy/,juggernaut_large.tex.png,"<p>THREAT ASSESSMENT: MOLD SCRAPPER</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>To no one's surprise, classifying this big fella as ""Heavy"" </p></div>
@@ -288,7 +288,7 @@ Mold,Heavy,Mold Scrapper,/control-resonant-reference/images/enemies/mold/heavy/,
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>The Scrapper's front is covered with hardened Mold growths, which can take a beating, so deploying proper maneuvers/ordnance might make a difference if it comes to a fight</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Mold,Heavy,Mold Disperser,/control-resonant-reference/images/enemies/mold/heavy/,plague_barrage_large.tex.png,"<p>THREAT ASSESSMENT: MOLD DISPERSER</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>A huge ""Heavy"" type, clearly an offshoot of the ""Mold Plague"" variant</p></div>
@@ -299,7 +299,7 @@ Mold,Heavy,Mold Disperser,/control-resonant-reference/images/enemies/mold/heavy/
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>The tubelike structures are a point of vulnerability: if destroyed, they cause the Mold Disperser to lose effectiveness (Stunned? Disoriented? Not sure either term applies to something like the Mold)</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Mold,Heavy,Mold Plague,/control-resonant-reference/images/enemies/mold/heavy/,plague_large.tex.png,"<p>THREAT ASSESSMENT: MOLD PLAGUE</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>A huge ""Heavy"" type Mold variant</p></div>
@@ -312,7 +312,7 @@ Mold,Heavy,Mold Plague,/control-resonant-reference/images/enemies/mold/heavy/,pl
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>The Mold Plague's back carries a white Mold growth, apparently linked to something akin to a nervous system; reportedly, its destruction renders the Mold Plague much more vulnerable</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Mold,Heavy,Spore Mother,/control-resonant-reference/images/enemies/mold/heavy/,spore_large.tex.png,"<p>THREAT ASSESSMENT: SPORE MOTHER</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Falls under the ""Heavy"" category of Mold variants</p></div>
@@ -323,7 +323,7 @@ Mold,Heavy,Spore Mother,/control-resonant-reference/images/enemies/mold/heavy/,s
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>(For the record, I was not the one who named this one ""mother,"" that was Rick. I went to therapy and did the work precisely so I wouldn't feel the urge to do that)</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Mold,Heavy,Bloomed Spore Mother,/control-resonant-reference/images/enemies/mold/heavy/,spore_mines_large.tex.png,"<p>THREAT ASSESSMENT: BLOOMED SPORE MOTHER</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>A resilient ""Heavy"" variant</p></div>
@@ -333,7 +333,7 @@ Mold,Heavy,Bloomed Spore Mother,/control-resonant-reference/images/enemies/mold/
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>A crust (also ew) of hardened Mold essentially turns it into a floating tank</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Mold,Apex,Mold Blight - Apex,/control-resonant-reference/images/enemies/mold/apex/,miniboss_juggernaut_geysers_large.tex.png,"<p>THREAT ASSESSMENT: MOLD BLIGHT APEX</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>An ""Apex"" variant of the Mold Blight</p></div>
@@ -345,7 +345,7 @@ Mold,Apex,Mold Blight - Apex,/control-resonant-reference/images/enemies/mold/ape
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>(Not to a degree where you need to report me to anybody, Ricky, you get worried way too easily. I'm okay, all things considered. Anyway, not all emotions are bad, some good ones sneak in too. especially when I beat you at chess. Want a rematch, by the way?)</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Mold,Apex,Mold Plague - Apex,/control-resonant-reference/images/enemies/mold/apex/,miniboss_plague_large.tex.png,"<p>THREAT ASSESSMENT: MOLD PLAGUE - APEX</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>An ""Apex"" variant of the Mold Plague</p></div>
@@ -358,7 +358,7 @@ Mold,Apex,Mold Plague - Apex,/control-resonant-reference/images/enemies/mold/ape
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>(I'm gonna go lie down)</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p> "
+Senior Analyst, Threat Assessment Team</p> ",Base/1.4.2
 Hedron,Drone,Hedron Spike,/control-resonant-reference/images/enemies/hedron/drone/,astral_construct_large.tex.png,"<p>THREAT ASSESSMENT: HEDRON SPIKE</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>A ""Drone""-class Hedron variant</p></div>
@@ -370,7 +370,7 @@ Hedron,Drone,Hedron Spike,/control-resonant-reference/images/enemies/hedron/dron
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>(You're lucky you don't get migraines, Ricky)</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p>"
+Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hedron,Drone,Hedron Base,/control-resonant-reference/images/enemies/hedron/drone/,flux_horizontal_large.tex.png,"<p>THREAT ASSESSMENT: HEDRON BASE</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>A ""Drone""-class Hedron variant</p></div>
@@ -381,7 +381,7 @@ Hedron,Drone,Hedron Base,/control-resonant-reference/images/enemies/hedron/drone
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>(So... that's cleared that up nicely)</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p>"
+Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hedron,Drone,Hedron Flux,/control-resonant-reference/images/enemies/hedron/drone/,flux_large.tex.png,"<p>THREAT ASSESSMENT: HEDRON FLUX</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>A ""Drone""-class Hedron variant</p></div>
@@ -392,7 +392,7 @@ Hedron,Drone,Hedron Flux,/control-resonant-reference/images/enemies/hedron/drone
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>According to Research, the identical objects that make up its body may, in fact, just be single instances of the object in question, occupying multiple positions in space simultaneously (...I'm not sure what to do with that information)</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p>"
+Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hedron,Heavy,Hedron Axiom,/control-resonant-reference/images/enemies/hedron/heavy/,aggregate_beams_large.tex.png,"<p>THREAT ASSESSMENT: HEDRON AXIOM</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>A ""Heavy""-class Hedron variant</p></div>
@@ -404,7 +404,7 @@ Hedron,Heavy,Hedron Axiom,/control-resonant-reference/images/enemies/hedron/heav
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Ricky: the way you name these things is weird (I don't hate it though)</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p>"
+Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hedron,Heavy,Hedron Aggregate,/control-resonant-reference/images/enemies/hedron/heavy/,aggregate_large.tex.png,"<p>THREAT ASSESSMENT: HEDRON AGGREGATE</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>A ""Heavy""-class Hedron variant</p></div>
@@ -416,7 +416,7 @@ Hedron,Heavy,Hedron Aggregate,/control-resonant-reference/images/enemies/hedron/
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Why traffic lights? Why anything? (Not trying to be flippant; we really don't understand these things)</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p>"
+Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hedron,Heavy,Hedron Sequence,/control-resonant-reference/images/enemies/hedron/heavy/,swarm_large.tex.png,"<p>THREAT ASSESSMENT: HEDRON SEQUENCE</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Classification: Heavy</p></div>
@@ -430,7 +430,7 @@ Hedron,Heavy,Hedron Sequence,/control-resonant-reference/images/enemies/hedron/h
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>(...very creepy)</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p>"
+Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hedron,Heavy,Hedron Vector,/control-resonant-reference/images/enemies/hedron/heavy/,swarm_melee_large.tex.png,"<p>THREAT ASSESSMENT: HEDRON VECTOR</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Classification: Heavy</p></div>
@@ -442,7 +442,7 @@ Hedron,Heavy,Hedron Vector,/control-resonant-reference/images/enemies/hedron/hea
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>(For anyone unfortunate enough to end up fighting one of these things, I hereby officially endorse a ""kick 'em while they're down"" policy; you're welcome)</p></div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p>"
+Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hedron,Apex,Hedron Axiom - Apex,/control-resonant-reference/images/enemies/hedron/apex/,miniboss_aggregate_beams_large.tex.png,"<p>THREAT ASSESSMENT: HEDRON AXIOM - APEX</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>""Apex""-class Hedron variant, evidently based on (or a fork of?) both the Aggregate Apex and Axiom variants?</p></div>
@@ -468,7 +468,7 @@ Hedron,Apex,Hedron Axiom - Apex,/control-resonant-reference/images/enemies/hedro
 </div>
 </div>
 <p>Lydia M.B. McPierce<br />
-Senior Analyst, Threat Assessment Team</p>"
+Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hedron,Apex,Hedron Aggregate - Apex,/control-resonant-reference/images/enemies/hedron/apex/,miniboss_aggregate_large.tex.png,"<p>THREAT ASSESSMENT: HEDRON AGGREGATE - APEX</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
     <div style=""display:flex; flex-direction:row; gap:1rem;""><p>- </p><p>Hooo boy, where to even start with this one! Intel's spotty: as is often the case, much of this comes from interviews with Dylan Faden (see &#x2588;&#x2588;&#x2588;&#x2588;&#x2588;&#x2588;&#x2588;&#x2588;&#x2588;&#x2588;) </p></div>
@@ -495,7 +495,7 @@ Hedron,Apex,Hedron Aggregate - Apex,/control-resonant-reference/images/enemies/h
 </div>
     <p>Lydia M.B. McPierce
 <br />
-    Senior Analyst, Threat Assessment Team</p>"
+    Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hedron,Apex,Hedron Sequence - Apex,/control-resonant-reference/images/enemies/hedron/apex/,miniboss_swarm_large.tex.png,"<p>THREAT ASSESSMENT: HEDRON SEQUENCE - APEX</p>
 <div style=""margin-left:1rem; display:flex; line-height:1.5rem; flex-direction:column;"">
 
@@ -522,7 +522,7 @@ Hedron,Apex,Hedron Sequence - Apex,/control-resonant-reference/images/enemies/he
 </div>
     <p>Lydia M.B. McPierce
     <br />
-    Senior Analyst, Threat Assessment Team</p>"
+    Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
 Hedron,Apex,Hedron Vector - Apex,/control-resonant-reference/images/enemies/hedron/apex/,miniboss_swarm_melee_large.tex.png,"<p>THREAT ASSESSMENT: HEDRON VECTOR - APEX</p>
 <br />
 <br />
@@ -548,4 +548,4 @@ Hedron,Apex,Hedron Vector - Apex,/control-resonant-reference/images/enemies/hedr
     </div>
 </div>
     <p>Lydia M.B. McPierce<br />
-    Senior Analyst, Threat Assessment Team</p>"
+    Senior Analyst, Threat Assessment Team</p>",Base/1.4.2
