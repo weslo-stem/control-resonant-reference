@@ -27,6 +27,7 @@ nav:
       - reference/enemies/mold.md
       - reference/enemies/hedron.md
       - reference/enemies/resonants.md
+      - reference/enemies/secret-minibosses.md
     - Items:
       - reference/items/artifacts.md
       - reference/items/cosmetics.md
