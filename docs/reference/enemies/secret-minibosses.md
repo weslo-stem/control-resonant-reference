@@ -7,7 +7,7 @@
 ##### *(Hedron Vector Variant)*
 <div class="melee-upgrade-box" id="downtown-swarm" style="display:flex; flex-direction:column;">
     <div class="flex-container" style="flex-direction: row; align-items: flex-start; width: 100%;">
-        <img src="/control-resonant-reference/images/enemies/hedron-minibosses/downtown-swarm.png" style="border: 0px; margin: 0px; height:auto; width: 70%;" />
+        <img src="/control-resonant-reference/images/enemies/hedron-minibosses/downtown-swarm.png" style="border: 0px; margin: 0px; height:auto; width: 150%;" />
         
         {{ descriptions.downtownSwarm() }}
 
@@ -29,7 +29,7 @@
 ##### *(Hedron Sequence Variant)*
 <div class="melee-upgrade-box" id="central-swarm" style="display:flex; flex-direction:column;">
     <div class="flex-container" style="flex-direction: row; align-items: flex-start; width: 100%;">
-        <img src="/control-resonant-reference/images/enemies/hedron-minibosses/central-swarm.png" style="border: 0px; margin: 0px; height:auto; width: 70%;" />
+        <img src="/control-resonant-reference/images/enemies/hedron-minibosses/central-swarm.png" style="border: 0px; margin: 0px; height:auto; width: 150%;" />
         
         {{ descriptions.centralSwarm() }}
 
@@ -48,10 +48,10 @@
 <br>
 
 ### **Empowered Aggregate** (The Park, NG+)
-##### *(Axiom Variant)*
+##### *(Hedron Axiom Variant)*
 <div class="melee-upgrade-box" id="the-park-aggregate" style="display:flex; flex-direction:column;">
     <div class="flex-container" style="flex-direction: row; align-items: flex-start; width: 100%;">
-        <img src="/control-resonant-reference/images/enemies/hedron-minibosses/the-park-aggregate.png" style="border: 0px; margin: 0px; height:auto; width: 70%;" />
+        <img src="/control-resonant-reference/images/enemies/hedron-minibosses/the-park-aggregate.png" style="border: 0px; margin: 0px; height:auto; width: 150%;" />
         
         {{ descriptions.theparkAggregate() }}
 
@@ -70,10 +70,10 @@
 <br>
 
 ### **Empowered Aggregate** (Underpass, NG+)
-##### *(Aggregate Variant)*
+##### *(Hedron Aggregate Variant)*
 <div class="melee-upgrade-box" id="underpass-aggregate" style="display:flex; flex-direction:column;">
     <div class="flex-container" style="flex-direction: row; align-items: flex-start; width: 100%;">
-        <img src="/control-resonant-reference/images/enemies/hedron-minibosses/underpass-aggregate.png" style="border: 0px; margin: 0px; height:auto; width: 70%;" />
+        <img src="/control-resonant-reference/images/enemies/hedron-minibosses/underpass-aggregate.png" style="border: 0px; margin: 0px; height:auto; width: 150%;" />
         
         {{ descriptions.underpassAggregate() }}
 
@@ -95,7 +95,7 @@
 ##### *(Hedron Vector Variant)*
 <div class="melee-upgrade-box" id="unknown-aggregate" style="display:flex; flex-direction:column;">
     <div class="flex-container" style="flex-direction: row; align-items: flex-start; width: 100%;">
-        <img src="/control-resonant-reference/images/enemies/hedron-minibosses/unknown-swarm.png" style="border: 0px; margin: 0px; height:auto; width: 70%;" />
+        <img src="/control-resonant-reference/images/enemies/hedron-minibosses/unknown-swarm.png" style="border: 0px; margin: 0px; height:auto; width: 150%;" />
         
         {{ descriptions.unknownAggregate() }}
 
