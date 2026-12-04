@@ -33,6 +33,6 @@ plugins:
         show_toc_by_default: False
         enable_key_bindings: False
 extra:
-    nav_blur_terms: Hedron;Unknown;Underpass;The Physicist;Astral Plane;The Co-Director;Evacuation Zone (Secret)
+    nav_blur_terms: Hedron;Unknown;Underpass;The Physicist;Astral Plane;The Co-Director;Evacuation Zone (Secret);Secret Mini-Bosses
     ctx: /control-resonant-reference
     dmg_falter_formula: "`100% + ( Aberrant Strength * 1.67% )`"

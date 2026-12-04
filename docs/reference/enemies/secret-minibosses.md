@@ -4,7 +4,7 @@
 <br>
 
 ### **Empowered Swarm** (Downtown, NG+)
-##### *(Hedron Vector A Variant)*
+##### *(Hedron Vector Variant)*
 <div class="melee-upgrade-box" id="downtown-swarm" style="display:flex; flex-direction:column;">
     <div class="flex-container" style="flex-direction: row; align-items: flex-start; width: 100%;">
         <img src="/control-resonant-reference/images/enemies/hedron-minibosses/downtown-swarm.png" style="border: 0px; margin: 0px; height:auto; width: 70%;" />
@@ -91,13 +91,13 @@
 </div>
 <br>
 
-### **Empowered Swarm** (Unknown, NG+)
-##### *(Hedron Vector B Variant)*
-<div class="melee-upgrade-box" id="unknown-swarm" style="display:flex; flex-direction:column;">
+### **Empowered Aggregate** (Unknown, NG+)
+##### *(Hedron Vector Variant)*
+<div class="melee-upgrade-box" id="unknown-aggregate" style="display:flex; flex-direction:column;">
     <div class="flex-container" style="flex-direction: row; align-items: flex-start; width: 100%;">
         <img src="/control-resonant-reference/images/enemies/hedron-minibosses/unknown-swarm.png" style="border: 0px; margin: 0px; height:auto; width: 70%;" />
         
-        {{ descriptions.unknownSwarm() }}
+        {{ descriptions.unknownAggregate() }}
 
     </div>
 </div>
@@ -107,7 +107,7 @@
     </div>
     <div class="flex-container" style="flex-direction: row; align-items: flex-start; width: 100%;">
         
-        {{ descriptions.unknownSwarm() }}
+        {{ descriptions.unknownAggregate() }}
 
     </div>
 </div>
