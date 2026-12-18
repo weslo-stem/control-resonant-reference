@@ -2,12 +2,15 @@
 {% set reader=pd_read_csv(csv) %}
 
 {% for _,item in reader.iterrows() %}
-<div class="flex-container">
+<div style="position:relative" class="flex-container">
+    {%- if item['Game Ver'] != "Base/1.4.2" -%}
+    <p style="font-size:12px ; position: absolute; top: 0px; right: 0px;">[Ver {{item['Game Ver']}}]</p>
+    {%- endif -%}
     <div class="box-icon-primary left-box">
         <a href="{{item['navpage']}}">
             <img src="{{item['img medium']}}" alt="{{item['Artifact']}} Icon">
         </a>
-        <div class="image-title"><a href="{{item['navpage']}}"><b>{{item['Artifact']}}</b></a></div>
+        <div class="image-title" style="text-align: center;"><a href="{{item['navpage']}}"><b>{{item['Artifact']}}</b></a></div>
     </div>
     {% set desc = item['fixeddesc']
     .replace("#Health#", '<img src="/control-resonant-reference/icons/status_effects/icn_status_health.svg" /><strong><b>Health</b></strong>')
@@ -43,7 +46,7 @@
     %}
     <div class="image-subtitle right-box">
         <p style="margin: 0 0 0 0;">
-            <img style="height: auto; margin: 0 0 0 0; vertical-align: central;" src="/control-resonant-reference/icons/artifact_categories/icn_category_{{item['Category'].lower()}}.svg" /> <b><i>{{item['Category']}}</i></b>
+            <img style="height: auto; margin: 0 0 0 0; vertical-align: central;" src="/control-resonant-reference/icons/artifact_categories/icn_category_{{item['Category'].lower()}}.svg" /> <b>{{item['Category']}}</b>
         </p>
         <p class="inline-svg">
             {{desc}}

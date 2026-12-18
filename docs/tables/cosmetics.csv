@@ -594,8 +594,8 @@ Accessories,Third Ice Baseball Cap,A commemorative item from the 33rd anniversar
     ""full"": ""outfit_item_dylan_accessories_vendorcap_default.tex.png""
   }
 }",Base/1.4.2
-Accessories,K9 Frequency Receiver,Experimental device that mimics the hearing ability of dogs.,"[Base/1.4.2] Unobtainable<br>
-[1.5] Obtained upon completing NG++","{
+Accessories,K9 Frequency Receiver,Experimental device that mimics the hearing ability of dogs.,"[Ver 1.5] Obtained upon completing NG++ <br>
+<s><i>[Ver Base/1.4.2] Unobtainable</i></s> ","{
   ""Default"": {
     ""full"": ""outfit_item_dylan_accessories_dogears_default.tex.png""
   }

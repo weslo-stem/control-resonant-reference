@@ -65,6 +65,7 @@ We highly recommend playing through your first time entirely blind. This is pure
         <p style="text-indent: 1em;">🔻 <a style="color: var(--brown-red)" href="reference/enemies/mold/">Mold</a></p>
         <p style="text-indent: 1em;">🔻 <span class="iBLURREDi"><a style="color: var(--brown-red)" href="reference/enemies/hedron/">Hedron</a></span></p>
         <p style="text-indent: 1em;">🔻 <a style="color: var(--brown-red)" href="reference/enemies/resonants/">Resonants</a></p>
+        <p style="text-indent: 1em;">🔻 <span class="iBLURREDi"><a style="color: var(--brown-red)" href="reference/enemies/secret-minibosses/">Secret Mini-Bosses</a></span></p>
     </details>
     <details>
         <summary>Items</summary>

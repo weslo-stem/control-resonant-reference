@@ -696,9 +696,10 @@ thead {
 }
 
 .melee-upgrade-box {
-    display:flex;
+    display: flex;
     max-width: 100%;
     padding: 10px;
+    margin-bottom: 20px;
     overflow: hidden;
     background-color: #000000;
     border: 1px solid var(--floral-white);
@@ -710,7 +711,8 @@ thead {
 
 .mobile-melee-upgrade-box {
     width: 100%;
-    padding: 10px;
+    padding: 0px;
+    margin: 0px;
     overflow: hidden;
     background-color: #000000;
     border: 1px solid var(--floral-white);
@@ -863,6 +865,7 @@ thead {
 
 .cosmetic-container {
     display: flex;
+    padding: 10px;
     flex-direction: column;
     justify-content: center;
     align-content: center;
@@ -917,11 +920,15 @@ thead {
     .melee-upgrade-box {
         visibility: hidden;
         height: 0px;
+        padding: 0px;
+        margin: 0px;
     }
 
     .mobile-melee-upgrade-box {
         visibility: visible;
         height: auto;
+        padding: 10px;
+        margin-bottom: 20px;
     }
 
     .mobile-hide {
