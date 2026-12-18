@@ -1,0 +1,57 @@
+nav:
+  - index.md
+  - Reference:
+    - Combat:
+      - reference/combat/status-effects.md
+    - Dylan:
+      - Aberrant:
+        - Primary Forms:
+            - reference/dylan/aberrant/primary-forms/cleave.md
+            - reference/dylan/aberrant/primary-forms/strike.md
+            - reference/dylan/aberrant/primary-forms/glaive.md
+        - Secondary Forms:
+            - reference/dylan/aberrant/secondary-forms/crush.md
+            - reference/dylan/aberrant/secondary-forms/extend.md
+            - reference/dylan/aberrant/secondary-forms/drill.md
+        - Combo Finishers:
+            - reference/dylan/aberrant/combo-finishers/concussive-beatdown.md
+            - reference/dylan/aberrant/combo-finishers/uppercut-surge.md
+            - reference/dylan/aberrant/combo-finishers/wide-edge.md
+            - reference/dylan/aberrant/combo-finishers/spin-edge.md
+            - reference/dylan/aberrant/combo-finishers/split-pivot.md
+            - reference/dylan/aberrant/combo-finishers/split-orbit.md
+      - Combat Abilities: reference/dylan/combat-abilities.md
+      - Talents: reference/dylan/talents.md
+    - Enemies: 
+      - reference/enemies/hiss.md
+      - reference/enemies/mold.md
+      - reference/enemies/hedron.md
+      - reference/enemies/resonants.md
+      - reference/enemies/secret-minibosses.md
+    - Items:
+      - reference/items/artifacts.md
+      - reference/items/cosmetics.md
+      - reference/items/key-items.md
+      - reference/items/materials.md
+    - World:
+      - reference/world/quests.md
+      - Zones:
+        - reference/world/zones/downtown.md
+        - reference/world/zones/central.md
+        - reference/world/zones/evacuation-zone.md
+        - reference/world/zones/west-incursion-zone.md
+        - reference/world/zones/the-park.md
+        - reference/world/zones/underpass.md
+        - reference/world/zones/unknown.md
+      - Vendors:
+        - Downtown: reference/world/vendors/downtown.md
+        - Central: reference/world/vendors/central.md
+        - Evacuation Zone: reference/world/vendors/evacuation-zone.md
+        - Evacuation Zone (Secret): reference/world/vendors/secret-evacuation-zone.md
+        - West Incursion Zone: reference/world/vendors/west-incursion-zone.md
+        - The Park: reference/world/vendors/the-park.md
+        - Underpass: reference/world/vendors/underpass.md
+        - Unknown: reference/world/vendors/unknown.md
+  - Library:
+    - library/documents.md
+    - library/guides.md
